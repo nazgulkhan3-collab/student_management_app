@@ -1,3 +1,6 @@
+**Author:** Gulnaz Khan (`@nazgulkhan3-collab`)
+**GitHub Repository:** https://github.com/nazgulkhan3-collab/student_management_app
+**Live Web App:** https://nazgulkhan3-collab.github.io/student_management_app/
 # Student Management App (Flutter)
 
 Mobile Computing Lab project. Android + Chrome. All data is kept in memory
