@@ -106,3 +106,5 @@ roll number must be unique (`rollNumberExists`).
 7. Type part of a name in search -> list filters live; type nonsense -> "No student found"; tap X -> full list.
 8. Tap a card -> details screen; Edit and Delete work from there.
 9. Resize the Chrome window: below 900 px you get the phone layout, above it the sidebar layout.
+## 8. Screenshots
+Add screenshots of the Dashboard, All Students, and Add/Edit screens here.
