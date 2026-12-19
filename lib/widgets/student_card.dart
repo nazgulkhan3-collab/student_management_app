@@ -5,7 +5,8 @@ import '../theme/app_theme.dart';
 import 'fade_slide_in.dart';
 import 'student_avatar.dart';
 
-/// The student profile card used in the dashboard and in the student list.
+/// Displays a student's summary card (name, roll number, department, email)
+/// with hover elevation, tap-to-view details, and quick edit/delete actions.
 class StudentCard extends StatefulWidget {
   final Student student;
   final int index; // position in the list, used to stagger the animation
