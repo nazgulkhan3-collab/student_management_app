@@ -8,6 +8,7 @@ class AppTheme {
   // ----- Color palette -----
   static const Color navy = Color(0xFF142B4A); // primary
   static const Color blue = Color(0xFF2563EB); // secondary
+  static const Color royalBlue = Color(0xFF1E40AF); // mid-gradient stop
   static const Color background = Color(0xFFF4F7FB);
   static const Color lightBlue = Color(0xFFDBEAFE); // accent
   static const Color greyText = Color(0xFF64748B);
@@ -24,7 +25,7 @@ class AppTheme {
 
   // ----- Gradient used by headers and the main statistics card -----
   static const LinearGradient headerGradient = LinearGradient(
-    colors: [navy, Color(0xFF1E40AF)],
+    colors: [navy, royalBlue, blue],
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
   );
@@ -39,7 +40,7 @@ class AppTheme {
     );
 
     final buttonShape = RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(14),
+      borderRadius: BorderRadius.circular(16),
     );
     const buttonPadding = EdgeInsets.symmetric(horizontal: 24, vertical: 16);
     const buttonText = TextStyle(fontWeight: FontWeight.w600, fontSize: 15);
